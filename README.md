@@ -27,17 +27,6 @@ Aplicação web de apoio aos estudos para vestibulares. O projeto reúne um banc
 
 ### Backend
 
-Crie `backend/.env` com as credenciais do seu ambiente:
-
-```env
-DB_HOST=localhost
-DB_PORT=5432
-DB_NAME=nome_do_banco
-DB_USER=usuario
-DB_PASSWORD=senha
-CHAVE_JWT=uma_chave_secreta
-```
-
 Instale as dependências e inicie a API:
 
 ```bash
