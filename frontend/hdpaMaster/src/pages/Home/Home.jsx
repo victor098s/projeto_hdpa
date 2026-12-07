@@ -1,4 +1,13 @@
+<<<<<<< Updated upstream
 import { useState } from "react";
+=======
+// Importação de Hooks essenciais do React para gerenciamento de estado
+import { useState, useEffect } from "react";
+// Importação do Hook do react-router-dom para gerenciar o redirecionamento de páginas
+import { useNavigate } from "react-router-dom";
+
+// Importações de estilização (CSS Modules) e arquivos de imagens/logos locais
+>>>>>>> Stashed changes
 import styles from "./home.module.css";
 
 // CORREÇÃO: Adicionado o nome do arquivo 'LOGO2.png' ao final do caminho
@@ -11,7 +20,24 @@ import unicampLogo from "../../assets/unicamp.png";
 import pucLogo from "../../assets/puc.png";
 
 import tupiImage from "../../assets/tupi.png";
+<<<<<<< Updated upstream
 
+=======
+
+import Enem from "../Faculdades/Enem/Enem";
+
+// Importação dos componentes das páginas internas de cada faculdade
+import Usp from "../Faculdades/Usp/Usp";
+import Unicamp from "../Faculdades/Unicamp/Unicamp";
+import Unesp from "../Faculdades/Unesp/Unesp";
+import Puccamp from "../Faculdades/Puccamp/Puccamp";
+
+// Importação de ícones vetoriais da biblioteca lucide-react
+
+import pdfSimulado from "../../assets/SIMULADOS.pdf";
+import manualDoUsuario from "../../assets/MANUAL DO USUÁRIO.pdf";
+
+>>>>>>> Stashed changes
 import {
   BookOpen,
   ClipboardPen,
@@ -24,6 +50,10 @@ import {
 export default function Home() {
   const [currentSlide, setCurrentSlide] = useState(0);
 
+<<<<<<< Updated upstream
+=======
+// Array de objetos contendo as informações que preencherão os cards do carrossel
+>>>>>>> Stashed changes
   const universityCards = [
     { nome: "ENEM", logo: enemLogo },
     { nome: "USP", logo: uspLogo },
@@ -34,6 +64,29 @@ export default function Home() {
 
   const visibleCards = universityCards.slice(currentSlide, currentSlide + 3);
 
+<<<<<<< Updated upstream
+=======
+  // Função para redirecionar o usuário até a rota do Banco de Questões
+// Funções de navegação do carrossel (Avançar e Voltar) com validação de limites
+
+  const irParaBancoDeQuestoes = () => {
+    navigate("/bq");
+  };
+
+  const irParaDesempenho = () => {
+    navigate("/desempenho");
+  };
+
+  const irParaSimulado = () => {
+    window.open(pdfSimulado, "_blank", "noopener,noreferrer");
+  };
+
+  const abrirManualDoUsuario = () => {
+    window.open(manualDoUsuario, "_blank", "noopener,noreferrer");
+    setPerfilAberto(false);
+  };
+
+>>>>>>> Stashed changes
   const nextSlide = () => {
     if (currentSlide < universityCards.length - 3) {
       setCurrentSlide(currentSlide + 1);
