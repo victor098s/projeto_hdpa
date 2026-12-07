@@ -1,5 +1,87 @@
-/* Estilos do contêiner principal da página USP. */
-.container {
-    min-height: 100vh;  /* Define a altura mínima do elemento. */
-    background-color: rgb(251, 255, 255);   /* Define a cor de fundo. */
+/* Container da página informativa da USP. */
+.containerUsp {
+  background-color: #f3f3f3;
+}
+
+/* Área principal que organiza título, imagem e texto em coluna. */
+.sectionContentUsp {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  padding: 0 1rem;
+}
+
+h2 {
+  color: #afafaf;
+}
+
+/* Imagem/logo da USP exibida antes do texto. */
+.uspImg {
+  width: 320px;
+  position: relative;
+  left: -4rem;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  margin-left: 4rem;
+}
+
+/* Linha de título da seção de escolas universitárias. */
+.escolasUniversitariasUsp {
+  border-bottom: 1px solid #afafaf;
+  width: 85%;
+  margin-left: 4rem;
+}
+
+/* Bloco textual com largura máxima para leitura no desktop. */
+.sectionTextUsp {
+  max-width: 1200px;
+  color: #858585;
+  font-size: 22;
+  margin-bottom: 3rem;
+  margin-left: 4rem;
+}
+
+.sectionTextUsp p {
+  font-size: 16px;
+  line-height: 1.2;
+  color: #333333;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+/* Rodapé visual azul da página. */
+.footerUsp {
+  background-color: #0852f5;
+  height: 120px;
+  color: #0852f5;
+}
+
+/* Ajustes mobile para centralizar conteúdo e reduzir larguras. */
+@media (max-width: 768px) {
+  .sectionContentUsp {
+    max-width: 768px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .sectionTextUsp {
+    padding: 0 1rem;
+    max-width: 350px;
+    justify-content: center;
+    margin-left: -0.5rem;
+  }
+
+  .uspImg {
+    left: -7rem;
+  }
+
+  .escolasUniversitariasUsp {
+    width: 90%;
+    margin-left: -1rem;
+  }
+
+  .footerUsp {
+    height: 40px;
+  }
 }

@@ -1,4 +1,3 @@
-// Configura o Vite e ativa o suporte de desenvolvimento para React.
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 

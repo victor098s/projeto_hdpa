@@ -1,12 +1,6 @@
-<<<<<<< Updated upstream
 import logoImage from "../../assets/logo.png";
 import pdfSimulado from "../../assets/SIMULADOS.pdf";
 import manualDoUsuario from "../../assets/MANUAL DO USUÁRIO.pdf";
-=======
-// Componente reutilizável que exibe o logotipo, o menu e o botão de perfil.
-import logoImage from "../../assets/LOGO2.png";
-import React from "react";
->>>>>>> Stashed changes
 import styles from "./Header.module.css";
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";

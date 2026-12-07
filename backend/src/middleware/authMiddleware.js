@@ -1,4 +1,3 @@
-// Verifica o token Bearer das requisições protegidas e disponibiliza os dados do usuário.
 require("dotenv").config();
 const jwt = require("jsonwebtoken");
 

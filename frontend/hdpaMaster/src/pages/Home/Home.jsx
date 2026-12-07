@@ -1,12 +1,4 @@
-<<<<<<< Updated upstream
 // Importação de Hooks essenciais do React para gerenciamento de estado e ciclo de vida
-=======
-// Componente da página inicial: monta menu, carrossel, indicadores e avaliações.
-<<<<<<< Updated upstream
-import { useState } from "react";
-=======
-// Importação de Hooks essenciais do React para gerenciamento de estado
->>>>>>> Stashed changes
 import { useState, useEffect } from "react";
 // Importação do Hook do react-router-dom para gerenciar o redirecionamento de páginas
 import { useNavigate } from "react-router-dom";

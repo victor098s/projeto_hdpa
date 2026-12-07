@@ -1,62 +1,58 @@
-<<<<<<< Updated upstream
 /* Estilos herdados do template/base para componentes de demonstração e estados interativos. */
-=======
-/* Estilos iniciais do Vite, organizados por elementos e componentes da tela. */
->>>>>>> Stashed changes
 .counter {
-  font-size: 16px; /* Define o tamanho do texto. */
-  padding: 5px 10px; /* Define o espaço interno do elemento. */
-  border-radius: 5px; /* Arredonda os cantos do elemento. */
-  color: var(--accent); /* Define a cor do texto. */
-  background: var(--accent-bg); /* Define o fundo do elemento. */
-  border: 2px solid transparent; /* Define a borda do elemento. */
-  transition: border-color 0.3s; /* Suaviza a mudança visual da propriedade indicada. */
-  margin-bottom: 24px; /* Define o espaço abaixo do elemento. */
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: var(--accent);
+  background: var(--accent-bg);
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+  margin-bottom: 24px;
 
   &:hover {
-    border-color: var(--accent-border); /* Define a propriedade border-color usada para estilizar este elemento. */
+    border-color: var(--accent-border);
   }
   &:focus-visible {
-    outline: 2px solid var(--accent); /* Define o contorno do elemento. */
-    outline-offset: 2px; /* Define o afastamento do contorno. */
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
   }
 }
 
 /* Área de hero com elementos posicionados em camadas. */
 .hero {
-  position: relative; /* Define o método de posicionamento do elemento. */
+  position: relative;
 
   .base,
   .framework,
   .vite {
-    inset-inline: 0; /* Define a propriedade inset-inline usada para estilizar este elemento. */
-    margin: 0 auto; /* Define o espaço externo do elemento. */
+    inset-inline: 0;
+    margin: 0 auto;
   }
 
   .base {
-    width: 170px; /* Define a largura do elemento. */
-    position: relative; /* Define o método de posicionamento do elemento. */
-    z-index: 0; /* Define a ordem de sobreposição. */
+    width: 170px;
+    position: relative;
+    z-index: 0;
   }
 
   .framework,
   .vite {
-    position: absolute; /* Define o método de posicionamento do elemento. */
+    position: absolute;
   }
 
   .framework {
-    z-index: 1; /* Define a ordem de sobreposição. */
-    top: 34px; /* Define a propriedade top usada para estilizar este elemento. */
-    height: 28px; /* Define a altura do elemento. */
+    z-index: 1;
+    top: 34px;
+    height: 28px;
     transform: perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg)
       scale(1.4);
   }
 
   .vite {
-    z-index: 0; /* Define a ordem de sobreposição. */
-    top: 107px; /* Define a propriedade top usada para estilizar este elemento. */
-    height: 26px; /* Define a altura do elemento. */
-    width: auto; /* Define a largura do elemento. */
+    z-index: 0;
+    top: 107px;
+    height: 26px;
+    width: auto;
     transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg)
       scale(0.8);
   }
@@ -64,133 +60,133 @@
 
 /* Centraliza conteúdo verticalmente e ajusta espaçamentos em telas menores. */
 #center {
-  display: flex; /* Escolhe como os elementos internos são organizados. */
-  flex-direction: column; /* Define a direção de organização dos itens flex. */
-  gap: 25px; /* Define o espaço entre os itens. */
-  place-content: center; /* Define a propriedade place-content usada para estilizar este elemento. */
-  place-items: center; /* Define a propriedade place-items usada para estilizar este elemento. */
-  flex-grow: 1; /* Define a propriedade flex-grow usada para estilizar este elemento. */
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  place-content: center;
+  place-items: center;
+  flex-grow: 1;
 
   @media (max-width: 1024px) {
-    padding: 32px 20px 24px; /* Define o espaço interno do elemento. */
-    gap: 18px; /* Define o espaço entre os itens. */
+    padding: 32px 20px 24px;
+    gap: 18px;
   }
 }
 
 /* Bloco de próximos passos em duas colunas, adaptando para coluna no mobile. */
 #next-steps {
-  display: flex; /* Escolhe como os elementos internos são organizados. */
-  border-top: 1px solid var(--border); /* Define a propriedade border-top usada para estilizar este elemento. */
-  text-align: left; /* Define o alinhamento do texto. */
+  display: flex;
+  border-top: 1px solid var(--border);
+  text-align: left;
 
   & > div {
-    flex: 1 1 0; /* Define crescimento, redução e tamanho inicial do item flex. */
-    padding: 32px; /* Define o espaço interno do elemento. */
+    flex: 1 1 0;
+    padding: 32px;
     @media (max-width: 1024px) {
-      padding: 24px 20px; /* Define o espaço interno do elemento. */
+      padding: 24px 20px;
     }
   }
 
   .icon {
-    margin-bottom: 16px; /* Define o espaço abaixo do elemento. */
-    width: 22px; /* Define a largura do elemento. */
-    height: 22px; /* Define a altura do elemento. */
+    margin-bottom: 16px;
+    width: 22px;
+    height: 22px;
   }
 
   @media (max-width: 1024px) {
-    flex-direction: column; /* Define a direção de organização dos itens flex. */
-    text-align: center; /* Define o alinhamento do texto. */
+    flex-direction: column;
+    text-align: center;
   }
 }
 
 /* Coluna de documentação com divisória responsiva. */
 #docs {
-  border-right: 1px solid var(--border); /* Define a propriedade border-right usada para estilizar este elemento. */
+  border-right: 1px solid var(--border);
 
   @media (max-width: 1024px) {
-    border-right: none; /* Define a propriedade border-right usada para estilizar este elemento. */
-    border-bottom: 1px solid var(--border); /* Define a propriedade border-bottom usada para estilizar este elemento. */
+    border-right: none;
+    border-bottom: 1px solid var(--border);
   }
 }
 
 /* Lista de links sociais/externos com aparência de botões. */
 #next-steps ul {
-  list-style: none; /* Define a aparência dos marcadores da lista. */
-  padding: 0; /* Define o espaço interno do elemento. */
-  display: flex; /* Escolhe como os elementos internos são organizados. */
-  gap: 8px; /* Define o espaço entre os itens. */
-  margin: 32px 0 0; /* Define o espaço externo do elemento. */
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 8px;
+  margin: 32px 0 0;
 
   .logo {
-    height: 18px; /* Define a altura do elemento. */
+    height: 18px;
   }
 
   a {
-    color: var(--text-h); /* Define a cor do texto. */
-    font-size: 16px; /* Define o tamanho do texto. */
-    border-radius: 6px; /* Arredonda os cantos do elemento. */
-    background: var(--social-bg); /* Define o fundo do elemento. */
-    display: flex; /* Escolhe como os elementos internos são organizados. */
-    padding: 6px 12px; /* Define o espaço interno do elemento. */
-    align-items: center; /* Alinha os itens no eixo transversal. */
-    gap: 8px; /* Define o espaço entre os itens. */
-    text-decoration: none; /* Define a propriedade text-decoration usada para estilizar este elemento. */
-    transition: box-shadow 0.3s; /* Suaviza a mudança visual da propriedade indicada. */
+    color: var(--text-h);
+    font-size: 16px;
+    border-radius: 6px;
+    background: var(--social-bg);
+    display: flex;
+    padding: 6px 12px;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    transition: box-shadow 0.3s;
 
     &:hover {
-      box-shadow: var(--shadow); /* Aplica sombra ao elemento. */
+      box-shadow: var(--shadow);
     }
     .button-icon {
-      height: 18px; /* Define a altura do elemento. */
-      width: 18px; /* Define a largura do elemento. */
+      height: 18px;
+      width: 18px;
     }
   }
 
   @media (max-width: 1024px) {
-    margin-top: 20px; /* Define o espaço acima do elemento. */
-    flex-wrap: wrap; /* Define se os itens podem passar para outra linha. */
-    justify-content: center; /* Distribui os itens no eixo principal. */
+    margin-top: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
 
     li {
-      flex: 1 1 calc(50% - 8px); /* Define crescimento, redução e tamanho inicial do item flex. */
+      flex: 1 1 calc(50% - 8px);
     }
 
     a {
-      width: 100%; /* Define a largura do elemento. */
-      justify-content: center; /* Distribui os itens no eixo principal. */
-      box-sizing: border-box; /* Define como o tamanho inclui espaço interno e borda. */
+      width: 100%;
+      justify-content: center;
+      box-sizing: border-box;
     }
   }
 }
 
 /* Espaçador visual entre seções. */
 #spacer {
-  height: 88px; /* Define a altura do elemento. */
-  border-top: 1px solid var(--border); /* Define a propriedade border-top usada para estilizar este elemento. */
+  height: 88px;
+  border-top: 1px solid var(--border);
   @media (max-width: 1024px) {
-    height: 48px; /* Define a altura do elemento. */
+    height: 48px;
   }
 }
 
 /* Marcadores triangulares nas extremidades de uma linha. */
 .ticks {
-  position: relative; /* Define o método de posicionamento do elemento. */
-  width: 100%; /* Define a largura do elemento. */
+  position: relative;
+  width: 100%;
 
   &::before,
   &::after {
-    content: ''; /* Define o conteúdo criado pelo pseudo-elemento. */
-    position: absolute; /* Define o método de posicionamento do elemento. */
-    top: -4.5px; /* Define a propriedade top usada para estilizar este elemento. */
-    border: 5px solid transparent; /* Define a borda do elemento. */
+    content: '';
+    position: absolute;
+    top: -4.5px;
+    border: 5px solid transparent;
   }
 
   &::before {
-    left: 0; /* Define a propriedade left usada para estilizar este elemento. */
-    border-left-color: var(--border); /* Define a propriedade border-left-color usada para estilizar este elemento. */
+    left: 0;
+    border-left-color: var(--border);
   }
   &::after {
-    right: 0; /* Define a propriedade right usada para estilizar este elemento. */
-    border-right-color: var(--border); /* Define a propriedade border-right-color usada para estilizar este elemento. */
+    right: 0;
+    border-right-color: var(--border);
   }
 }

@@ -1,4 +1,3 @@
-// Executa no banco a consulta filtrada por vestibular, tema, tópicos e relevância.
 const pool = require("../config/database");
 
 async function selectView(

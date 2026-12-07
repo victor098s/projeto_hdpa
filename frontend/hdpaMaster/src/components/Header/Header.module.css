@@ -1,4 +1,3 @@
-<<<<<<< Updated upstream
 /* Estrutura principal do cabeçalho fixo no topo das páginas internas. */
 .header {
   width: 100%;
@@ -11,48 +10,26 @@
   border-bottom: 1px solid #ececec;
   box-sizing: border-box;
   position: relative;
-=======
-
-/* Estilos do cabeçalho, logotipo, menu e botão de perfil. */
-/* =========================================
-   HEADER
-========================================= */
-
-.header {
-  width: 100%; /* Define a largura do elemento. */
-  height: 92px; /* Define a altura do elemento. */
-  background: white; /* Define o fundo do elemento. */
-
-  display: flex; /* Escolhe como os elementos internos são organizados. */
-  align-items: center; /* Alinha os itens no eixo transversal. */
-  justify-content: space-between; /* Distribui os itens no eixo principal. */
-
-  padding: 0 42px; /* Define o espaço interno do elemento. */
-
-  border-bottom: 1px solid #ececec; /* Define a propriedade border-bottom usada para estilizar este elemento. */
-
-  box-sizing: border-box; /* Define como o tamanho inclui espaço interno e borda. */
->>>>>>> Stashed changes
 }
 
 /* Área da marca: mantém o logo alinhado e com tamanho controlado. */
 .logoArea {
-  display: flex; /* Escolhe como os elementos internos são organizados. */
-  align-items: center; /* Alinha os itens no eixo transversal. */
+  display: flex;
+  align-items: center;
 }
 
 .logoImage {
-  width: 165px; /* Define a largura do elemento. */
-  height: auto; /* Define a altura do elemento. */
-  object-fit: contain; /* Define como a imagem se ajusta à caixa. */
-  display: block; /* Escolhe como os elementos internos são organizados. */
+  width: 165px;
+  height: auto;
+  object-fit: contain;
+  display: block;
 }
 
 /* Menu desktop com os atalhos principais da plataforma. */
 .menu {
-  display: flex; /* Escolhe como os elementos internos são organizados. */
-  align-items: center; /* Alinha os itens no eixo transversal. */
-  gap: 90px; /* Define o espaço entre os itens. */
+  display: flex;
+  align-items: center;
+  gap: 90px;
 }
 
 /* Botão mobile que aparece apenas em telas pequenas. */
@@ -64,7 +41,6 @@
 
 /* Botões do menu com ícone em cima e texto abaixo. */
 .menuItem {
-<<<<<<< Updated upstream
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -77,21 +53,10 @@
   font-weight: 600;
   cursor: pointer;
   transition: 0.3s;
-=======
-  display: flex; /* Escolhe como os elementos internos são organizados. */
-  flex-direction: column; /* Define a direção de organização dos itens flex. */
-  align-items: center; /* Alinha os itens no eixo transversal. */
-  gap: 8px; /* Define o espaço entre os itens. */
-  color: #b7b7b7; /* Define a cor do texto. */
-  font-size: 15px; /* Define o tamanho do texto. */
-  font-weight: 600; /* Define a espessura do texto. */
-  cursor: pointer; /* Define o cursor exibido sobre o elemento. */
-  transition: 0.3s; /* Suaviza a mudança visual da propriedade indicada. */
->>>>>>> Stashed changes
 }
 
 .menuItem:hover {
-  color: #1554ff; /* Define a cor do texto. */
+  color: #1554ff;
 }
 
 /* Container do perfil usado como referência para posicionar o dropdown. */
@@ -101,21 +66,20 @@
 
 /* Botão circular que abre as opções de perfil. */
 .profileButton {
-  width: 52px; /* Define a largura do elemento. */
-  height: 52px; /* Define a altura do elemento. */
-  border: none; /* Define a borda do elemento. */
-  border-radius: 50%; /* Arredonda os cantos do elemento. */
-  background: #f4f4f4; /* Define o fundo do elemento. */
-  color: #b7b7b7; /* Define a cor do texto. */
-  display: flex; /* Escolhe como os elementos internos são organizados. */
-  align-items: center; /* Alinha os itens no eixo transversal. */
-  justify-content: center; /* Distribui os itens no eixo principal. */
-  cursor: pointer; /* Define o cursor exibido sobre o elemento. */
-  transition: 0.3s; /* Suaviza a mudança visual da propriedade indicada. */
+  width: 52px;
+  height: 52px;
+  border: none;
+  border-radius: 50%;
+  background: #f4f4f4;
+  color: #b7b7b7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s;
 }
 
 .profileButton:hover {
-<<<<<<< Updated upstream
   background: #1554ff;
   color: white;
 }
@@ -244,8 +208,4 @@
     object-fit: contain;
     display: block;
   }
-=======
-  background: #1554ff; /* Define o fundo do elemento. */
-  color: white; /* Define a cor do texto. */
->>>>>>> Stashed changes
 }

@@ -1,4 +1,3 @@
-// Define as regras do ESLint usadas para analisar JavaScript e JSX no projeto.
 import js from '@eslint/js'
 import globals from 'globals'
 import reactHooks from 'eslint-plugin-react-hooks'

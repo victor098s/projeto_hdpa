@@ -1,4 +1,3 @@
-// Ponto de entrada do React: cria a raiz e configura as rotas da aplicação.
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";

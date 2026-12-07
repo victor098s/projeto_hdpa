@@ -1,32 +1,29 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
 
-<<<<<<< Updated upstream
 /* Variáveis globais reutilizadas principalmente no login e em elementos de formulário. */
-=======
-/* Define fontes, variáveis globais e regras base compartilhadas pelas páginas. */
->>>>>>> Stashed changes
 :root {
-  --fonteFamilyBtn: "Poppins", sans-serif; /* Define a propriedade --fonteFamilyBtn usada para estilizar este elemento. */
-  --fontWeightBtn: bold; /* Define a propriedade --fontWeightBtn usada para estilizar este elemento. */
-  --fontSizeBtn: 24px; /* Define a propriedade --fontSizeBtn usada para estilizar este elemento. */
-  --fontFamilyLabel: "Poppins", sans-serif; /* Define a propriedade --fontFamilyLabel usada para estilizar este elemento. */
-  --fontFamilyH2: "Poppins", sans-serif; /* Define a propriedade --fontFamilyH2 usada para estilizar este elemento. */
-  --fontFamilyPlaceHolderInput: "Poppins", sans-serif; /* Define a propriedade --fontFamilyPlaceHolderInput usada para estilizar este elemento. */
-  --fontSizeH2: 36px; /* Define a propriedade --fontSizeH2 usada para estilizar este elemento. */
-   --colorPlaceHolderInput: #afafaf; /* Define a propriedade --colorPlaceHolderInput usada para estilizar este elemento. */
-  --colorH2: #afafaf; /* Define a propriedade --colorH2 usada para estilizar este elemento. */
-  --colorLabel: #afafaf; /* Define a propriedade --colorLabel usada para estilizar este elemento. */
-  --colorInputPlaceHolder: #afafaf; /* Define a propriedade --colorInputPlaceHolder usada para estilizar este elemento. */
+  --fonteFamilyBtn: "Poppins", sans-serif;
+  --fontWeightBtn: bold;
+  --fontSizeBtn: 24px;
+  --fontFamilyLabel: "Poppins", sans-serif;
+  --fontFamilyH2: "Poppins", sans-serif;
+  --fontFamilyPlaceHolderInput: "Poppins", sans-serif;
+  --fontSizeH2: 36px;
+   --colorPlaceHolderInput: #afafaf;
+  --colorH2: #afafaf;
+  --colorLabel: #afafaf;
+  --colorInputPlaceHolder: #afafaf;
 }
 
 /* Reset básico para remover espaçamentos padrões e facilitar layouts previsíveis. */
 * {
-  margin: 0; /* Define o espaço externo do elemento. */
-  padding: 0; /* Define o espaço interno do elemento. */
-  box-sizing: border-box; /* Define como o tamanho inclui espaço interno e borda. */
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 /* Garante que o corpo da página ocupe pelo menos a altura inteira da viewport. */
 body {
-  min-height: 100vh; /* Define a altura mínima do elemento. */
+  min-height: 100vh;
 }
+

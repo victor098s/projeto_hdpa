@@ -1,4 +1,3 @@
-// Configura e exporta o pool de conexões usado para consultar o PostgreSQL.
 require("dotenv").config();
 const { Pool } = require("pg");
   

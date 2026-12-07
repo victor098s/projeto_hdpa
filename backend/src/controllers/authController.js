@@ -1,4 +1,3 @@
-// Recebe os dados de login, confere a senha e devolve um token JWT.
 const jwt = require("jsonwebtoken");
 const pool = require("../config/database");
 async function login(req, res) {
