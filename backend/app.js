@@ -1,4 +1,9 @@
+<<<<<<< Updated upstream
 require("dotenv").config();
+=======
+// Inicializa o servidor Express, configura middleware e registra as rotas da API.
+require("dotenv").config()
+>>>>>>> Stashed changes
 const express = require("express");
 const app = express();
 const port = 3000;

@@ -1,18 +1,19 @@
+/* Estilos da página inicial, divididos em cabeçalho, seções e componentes. */
 /* =========================================
    CONTAINER
 ========================================= */
 
 body {
-  margin: 0;
-  padding: 0;
-  background: #f5f5f7;
-  font-family: "Inter", sans-serif;
-  overflow-x: hidden;
+  margin: 0; /* Define o espaço externo do elemento. */
+  padding: 0; /* Define o espaço interno do elemento. */
+  background: #f5f5f7; /* Define o fundo do elemento. */
+  font-family: "Inter", sans-serif; /* Define a fonte do texto. */
+  overflow-x: hidden; /* Controla o conteúdo que ultrapassa horizontalmente. */
 }
 
 .container {
-  width: 100%;
-  min-height: 100vh;
+  width: 100%; /* Define a largura do elemento. */
+  min-height: 100vh; /* Define a altura mínima do elemento. */
 }
 
 /* =========================================
@@ -20,19 +21,19 @@ body {
 ========================================= */
 
 .header {
-  width: 100%;
-  height: 92px;
-  background: white;
+  width: 100%; /* Define a largura do elemento. */
+  height: 92px; /* Define a altura do elemento. */
+  background: white; /* Define o fundo do elemento. */
 
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  display: flex; /* Escolhe como os elementos internos são organizados. */
+  align-items: center; /* Alinha os itens no eixo transversal. */
+  justify-content: space-between; /* Distribui os itens no eixo principal. */
 
-  padding: 0 42px;
+  padding: 0 42px; /* Define o espaço interno do elemento. */
 
-  border-bottom: 1px solid #ececec;
+  border-bottom: 1px solid #ececec; /* Define a propriedade border-bottom usada para estilizar este elemento. */
 
-  box-sizing: border-box;
+  box-sizing: border-box; /* Define como o tamanho inclui espaço interno e borda. */
 }
 
 .profileBox {
@@ -65,15 +66,15 @@ body {
 ========================================= */
 
 .logoArea {
-  display: flex;
-  align-items: center;
+  display: flex; /* Escolhe como os elementos internos são organizados. */
+  align-items: center; /* Alinha os itens no eixo transversal. */
 }
 
 .logoImage {
-  width: 165px;
-  height: auto;
-  object-fit: contain;
-  display: block;
+  width: 165px; /* Define a largura do elemento. */
+  height: auto; /* Define a altura do elemento. */
+  object-fit: contain; /* Define como a imagem se ajusta à caixa. */
+  display: block; /* Escolhe como os elementos internos são organizados. */
 }
 
 /* =========================================
@@ -81,25 +82,25 @@ body {
 ========================================= */
 
 .menu {
-  display: flex;
-  align-items: center;
-  gap: 90px;
+  display: flex; /* Escolhe como os elementos internos são organizados. */
+  align-items: center; /* Alinha os itens no eixo transversal. */
+  gap: 90px; /* Define o espaço entre os itens. */
 }
 
 .menuItem {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 8px;
-  color: #b7b7b7;
-  font-size: 15px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: 0.3s;
+  display: flex; /* Escolhe como os elementos internos são organizados. */
+  flex-direction: column; /* Define a direção de organização dos itens flex. */
+  align-items: center; /* Alinha os itens no eixo transversal. */
+  gap: 8px; /* Define o espaço entre os itens. */
+  color: #b7b7b7; /* Define a cor do texto. */
+  font-size: 15px; /* Define o tamanho do texto. */
+  font-weight: 600; /* Define a espessura do texto. */
+  cursor: pointer; /* Define o cursor exibido sobre o elemento. */
+  transition: 0.3s; /* Suaviza a mudança visual da propriedade indicada. */
 }
 
 .menuItem:hover {
-  color: #1554ff;
+  color: #1554ff; /* Define a cor do texto. */
 }
 
 /* =========================================
@@ -107,22 +108,22 @@ body {
 ========================================= */
 
 .profileButton {
-  width: 52px;
-  height: 52px;
-  border: none;
-  border-radius: 50%;
-  background: #f4f4f4;
-  color: #b7b7b7;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: 0.3s;
+  width: 52px; /* Define a largura do elemento. */
+  height: 52px; /* Define a altura do elemento. */
+  border: none; /* Define a borda do elemento. */
+  border-radius: 50%; /* Arredonda os cantos do elemento. */
+  background: #f4f4f4; /* Define o fundo do elemento. */
+  color: #b7b7b7; /* Define a cor do texto. */
+  display: flex; /* Escolhe como os elementos internos são organizados. */
+  align-items: center; /* Alinha os itens no eixo transversal. */
+  justify-content: center; /* Distribui os itens no eixo principal. */
+  cursor: pointer; /* Define o cursor exibido sobre o elemento. */
+  transition: 0.3s; /* Suaviza a mudança visual da propriedade indicada. */
 }
 
 .profileButton:hover {
-  background: #1554ff;
-  color: white;
+  background: #1554ff; /* Define o fundo do elemento. */
+  color: white; /* Define a cor do texto. */
 }
 
 /* Posiciona a caixa de perfil como um dropdown abaixo do botão */
@@ -139,19 +140,28 @@ body {
 ========================================= */
 
 .hero {
-  width: calc(100% - 120px);
-  margin: 38px auto 0;
-  display: flex;
-  justify-content: center;
+  width: calc(100% - 120px); /* Define a largura do elemento. */
+  margin: 38px auto 0; /* Define o espaço externo do elemento. */
+  display: flex; /* Escolhe como os elementos internos são organizados. */
+  justify-content: center; /* Distribui os itens no eixo principal. */
 }
 
 .heroImage {
+<<<<<<< Updated upstream
   width: 82%;
   height: 200px;
   object-fit: cover;
   border-radius: 42px;
   display: block;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+=======
+  width: 82%; /* Define a largura do elemento. */
+  height: 260px; /* Define a altura do elemento. */
+  object-fit: cover; /* Define como a imagem se ajusta à caixa. */
+  border-radius: 42px; /* Arredonda os cantos do elemento. */
+  display: block; /* Escolhe como os elementos internos são organizados. */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04); /* Aplica sombra ao elemento. */
+>>>>>>> Stashed changes
 }
 
 /* =========================================
@@ -159,8 +169,8 @@ body {
 ========================================= */
 
 .section {
-  width: calc(100% - 120px);
-  margin: 42px auto 0;
+  width: calc(100% - 120px); /* Define a largura do elemento. */
+  margin: 42px auto 0; /* Define o espaço externo do elemento. */
 }
 
 /* =========================================
@@ -168,10 +178,10 @@ body {
 ========================================= */
 
 .section h2 {
-  color: #8f8f8f;
-  font-size: 30px;
-  font-weight: 700;
-  margin-bottom: 22px;
+  color: #8f8f8f; /* Define a cor do texto. */
+  font-size: 30px; /* Define o tamanho do texto. */
+  font-weight: 700; /* Define a espessura do texto. */
+  margin-bottom: 22px; /* Define o espaço abaixo do elemento. */
 }
 
 /* =========================================
@@ -179,20 +189,21 @@ body {
 ========================================= */
 
 .carouselWrapper {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 22px;
+  width: 100%; /* Define a largura do elemento. */
+  display: flex; /* Escolhe como os elementos internos são organizados. */
+  align-items: center; /* Alinha os itens no eixo transversal. */
+  justify-content: center; /* Distribui os itens no eixo principal. */
+  gap: 22px; /* Define o espaço entre os itens. */
 }
 
 .carousel {
-  display: flex;
-  align-items: center;
-  gap: 26px;
+  display: flex; /* Escolhe como os elementos internos são organizados. */
+  align-items: center; /* Alinha os itens no eixo transversal. */
+  gap: 26px; /* Define o espaço entre os itens. */
 }
 
 .uniCard {
+<<<<<<< Updated upstream
   width: 230px;
   height: 92px;
   background: #f5f5f7;
@@ -209,12 +220,30 @@ body {
 .uniCard:hover {
   transform: translateY(-4px);
   background: #f4f4f6;
+=======
+  width: 230px; /* Define a largura do elemento. */
+  height: 92px; /* Define a altura do elemento. */
+  background: #f4f4f4; /* Define o fundo do elemento. */
+  border-radius: 34px; /* Arredonda os cantos do elemento. */
+  display: flex; /* Escolhe como os elementos internos são organizados. */
+  align-items: center; /* Alinha os itens no eixo transversal. */
+  justify-content: center; /* Distribui os itens no eixo principal. */
+  flex-shrink: 0; /* Define a propriedade flex-shrink usada para estilizar este elemento. */
+  cursor: pointer; /* Define o cursor exibido sobre o elemento. */
+  transition: 0.3s; /* Suaviza a mudança visual da propriedade indicada. */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.02); /* Aplica sombra ao elemento. */
+}
+
+.uniCard:hover {
+  transform: translateY(-4px); /* Aplica uma transformação visual ao elemento. */
+  background: #f3f3f3; /* Define o fundo do elemento. */
+>>>>>>> Stashed changes
 }
 
 .uniLogo {
-  width: 200px;
-  height: auto;
-  object-fit: contain;
+  width: 200px; /* Define a largura do elemento. */
+  height: auto; /* Define a altura do elemento. */
+  object-fit: contain; /* Define como a imagem se ajusta à caixa. */
 }
 
 /* =========================================
@@ -222,24 +251,24 @@ body {
 ========================================= */
 
 .arrowButton {
-  width: 50px;
-  height: 50px;
-  min-width: 50px;
-  border: none;
-  border-radius: 50%;
-  background: #f1f1f1;
-  color: #b8b8b8;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: 0.3s;
-  font-size: 22px;
+  width: 50px; /* Define a largura do elemento. */
+  height: 50px; /* Define a altura do elemento. */
+  min-width: 50px; /* Define a largura mínima do elemento. */
+  border: none; /* Define a borda do elemento. */
+  border-radius: 50%; /* Arredonda os cantos do elemento. */
+  background: #f1f1f1; /* Define o fundo do elemento. */
+  color: #b8b8b8; /* Define a cor do texto. */
+  display: flex; /* Escolhe como os elementos internos são organizados. */
+  align-items: center; /* Alinha os itens no eixo transversal. */
+  justify-content: center; /* Distribui os itens no eixo principal. */
+  cursor: pointer; /* Define o cursor exibido sobre o elemento. */
+  transition: 0.3s; /* Suaviza a mudança visual da propriedade indicada. */
+  font-size: 22px; /* Define o tamanho do texto. */
 }
 
 .arrowButton:hover {
-  background: #1554ff;
-  color: white;
+  background: #1554ff; /* Define o fundo do elemento. */
+  color: white; /* Define a cor do texto. */
 }
 
 /* =========================================
@@ -247,25 +276,25 @@ body {
 ========================================= */
 
 .overview {
-  display: flex;
-  gap: 32px;
+  display: flex; /* Escolhe como os elementos internos são organizados. */
+  gap: 32px; /* Define o espaço entre os itens. */
 }
 
 .card {
-  flex: 1;
-  background: white;
-  border-radius: 40px;
-  padding: 40px;
-  height: 560px;
-  width: 100%;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+  flex: 1; /* Define crescimento, redução e tamanho inicial do item flex. */
+  background: white; /* Define o fundo do elemento. */
+  border-radius: 40px; /* Arredonda os cantos do elemento. */
+  padding: 40px; /* Define o espaço interno do elemento. */
+  height: 560px; /* Define a altura do elemento. */
+  width: 100%; /* Define a largura do elemento. */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03); /* Aplica sombra ao elemento. */
 }
 
 .card h3 {
-  color: #9d9d9d;
-  font-size: 24px;
-  font-weight: 700;
-  margin-bottom: 30px;
+  color: #9d9d9d; /* Define a cor do texto. */
+  font-size: 24px; /* Define o tamanho do texto. */
+  font-weight: 700; /* Define a espessura do texto. */
+  margin-bottom: 30px; /* Define o espaço abaixo do elemento. */
 }
 
 /* =========================================
@@ -273,11 +302,11 @@ body {
 ========================================= */
 
 .pieChart {
-  width: 280px;
-  height: 280px;
-  margin: 0 auto 30px;
-  border-radius: 50%;
-  background: conic-gradient(#1b2cff 0% 13%, #4d6dff 13% 100%);
+  width: 280px; /* Define a largura do elemento. */
+  height: 280px; /* Define a altura do elemento. */
+  margin: 0 auto 30px; /* Define o espaço externo do elemento. */
+  border-radius: 50%; /* Arredonda os cantos do elemento. */
+  background: conic-gradient(#1b2cff 0% 13%, #4d6dff 13% 100%); /* Define o fundo do elemento. */
 }
 
 /* =========================================
@@ -285,26 +314,26 @@ body {
 ========================================= */
 
 .progressArea {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
+  display: flex; /* Escolhe como os elementos internos são organizados. */
+  flex-direction: column; /* Define a direção de organização dos itens flex. */
+  gap: 14px; /* Define o espaço entre os itens. */
 }
 
 .progress {
-  height: 46px;
-  border-radius: 999px;
-  background: linear-gradient(90deg, #466dff, #5a7cff);
-  color: white;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 18px;
-  font-size: 17px;
-  font-weight: 700;
+  height: 46px; /* Define a altura do elemento. */
+  border-radius: 999px; /* Arredonda os cantos do elemento. */
+  background: linear-gradient(90deg, #466dff, #5a7cff); /* Define o fundo do elemento. */
+  color: white; /* Define a cor do texto. */
+  display: flex; /* Escolhe como os elementos internos são organizados. */
+  align-items: center; /* Alinha os itens no eixo transversal. */
+  justify-content: space-between; /* Distribui os itens no eixo principal. */
+  padding: 0 18px; /* Define o espaço interno do elemento. */
+  font-size: 17px; /* Define o tamanho do texto. */
+  font-weight: 700; /* Define a espessura do texto. */
 }
 
 .progressDark {
-  background: linear-gradient(90deg, #2810d8, #1200b7);
+  background: linear-gradient(90deg, #2810d8, #1200b7); /* Define o fundo do elemento. */
 }
 
 /* =========================================
@@ -312,45 +341,45 @@ body {
 ========================================= */
 
 .barChart {
-  display: flex;
-  flex-direction: column;
-  gap: 28px;
-  margin-top: 46px;
+  display: flex; /* Escolhe como os elementos internos são organizados. */
+  flex-direction: column; /* Define a direção de organização dos itens flex. */
+  gap: 28px; /* Define o espaço entre os itens. */
+  margin-top: 46px; /* Define o espaço acima do elemento. */
 }
 
 .barRow {
-  display: flex;
-  align-items: center;
-  gap: 18px;
+  display: flex; /* Escolhe como os elementos internos são organizados. */
+  align-items: center; /* Alinha os itens no eixo transversal. */
+  gap: 18px; /* Define o espaço entre os itens. */
 }
 
 .barRow span {
-  width: 60px;
-  color: #9b9b9b;
-  font-size: 20px;
-  font-weight: 700;
+  width: 60px; /* Define a largura do elemento. */
+  color: #9b9b9b; /* Define a cor do texto. */
+  font-size: 20px; /* Define o tamanho do texto. */
+  font-weight: 700; /* Define a espessura do texto. */
 }
 
 .bar {
-  height: 42px;
-  border-radius: 12px;
-  background: linear-gradient(90deg, #4f6fff, #3f6bff);
+  height: 42px; /* Define a altura do elemento. */
+  border-radius: 12px; /* Arredonda os cantos do elemento. */
+  background: linear-gradient(90deg, #4f6fff, #3f6bff); /* Define o fundo do elemento. */
 }
 
 .bar1 {
-  width: 100%;
+  width: 100%; /* Define a largura do elemento. */
 }
 
 .bar2 {
-  width: 85%;
+  width: 85%; /* Define a largura do elemento. */
 }
 
 .bar3 {
-  width: 66%;
+  width: 66%; /* Define a largura do elemento. */
 }
 
 .bar4 {
-  width: 42%;
+  width: 42%; /* Define a largura do elemento. */
 }
 
 /* =========================================
@@ -358,49 +387,49 @@ body {
 ========================================= */
 
 .reviewCard {
-  background: white;
-  border-radius: 40px;
-  padding: 34px;
-  display: flex;
-  gap: 24px;
-  align-items: flex-start;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+  background: white; /* Define o fundo do elemento. */
+  border-radius: 40px; /* Arredonda os cantos do elemento. */
+  padding: 34px; /* Define o espaço interno do elemento. */
+  display: flex; /* Escolhe como os elementos internos são organizados. */
+  gap: 24px; /* Define o espaço entre os itens. */
+  align-items: flex-start; /* Alinha os itens no eixo transversal. */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03); /* Aplica sombra ao elemento. */
 }
 
 .reviewCard img {
-  width: 82px;
-  height: 82px;
-  border-radius: 50%;
-  object-fit: cover;
+  width: 82px; /* Define a largura do elemento. */
+  height: 82px; /* Define a altura do elemento. */
+  border-radius: 50%; /* Arredonda os cantos do elemento. */
+  object-fit: cover; /* Define como a imagem se ajusta à caixa. */
 }
 
 .reviewContent {
-  flex: 1;
+  flex: 1; /* Define crescimento, redução e tamanho inicial do item flex. */
 }
 
 .reviewTop {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 16px;
+  display: flex; /* Escolhe como os elementos internos são organizados. */
+  align-items: center; /* Alinha os itens no eixo transversal. */
+  justify-content: space-between; /* Distribui os itens no eixo principal. */
+  margin-bottom: 16px; /* Define o espaço abaixo do elemento. */
 }
 
 .reviewTop h4 {
-  color: #8c8c8c;
-  font-size: 25px;
-  font-weight: 700;
+  color: #8c8c8c; /* Define a cor do texto. */
+  font-size: 25px; /* Define o tamanho do texto. */
+  font-weight: 700; /* Define a espessura do texto. */
 }
 
 .stars {
-  color: #ffd400;
-  font-size: 32px;
-  letter-spacing: 5px;
+  color: #ffd400; /* Define a cor do texto. */
+  font-size: 32px; /* Define o tamanho do texto. */
+  letter-spacing: 5px; /* Define a propriedade letter-spacing usada para estilizar este elemento. */
 }
 
 .reviewContent p {
-  color: #a1a1a1;
-  font-size: 18px;
-  line-height: 1.8;
+  color: #a1a1a1; /* Define a cor do texto. */
+  font-size: 18px; /* Define o tamanho do texto. */
+  line-height: 1.8; /* Define a altura das linhas de texto. */
 }
 
 /* =========================================
@@ -408,10 +437,10 @@ body {
 ========================================= */
 
 .footer {
-  width: 100%;
-  height: 90px;
-  background: #1554ff;
-  margin-top: 60px;
+  width: 100%; /* Define a largura do elemento. */
+  height: 90px; /* Define a altura do elemento. */
+  background: #1554ff; /* Define o fundo do elemento. */
+  margin-top: 60px; /* Define o espaço acima do elemento. */
 }
 
 /* =========================================
@@ -420,34 +449,35 @@ body {
 
 @media (max-width: 1200px) {
   .menu {
-    gap: 32px;
+    gap: 32px; /* Define o espaço entre os itens. */
   }
   .overview {
-    flex-direction: column;
+    flex-direction: column; /* Define a direção de organização dos itens flex. */
   }
   .carousel {
-    gap: 16px;
+    gap: 16px; /* Define o espaço entre os itens. */
   }
   .uniCard {
-    width: 180px;
+    width: 180px; /* Define a largura do elemento. */
   }
 }
 
 @media (max-width: 900px) {
   .header {
-    padding: 0 20px;
+    padding: 0 20px; /* Define o espaço interno do elemento. */
   }
   .menu {
-    display: none;
+    display: none; /* Escolhe como os elementos internos são organizados. */
   }
   .section,
   .hero {
-    width: calc(100% - 40px);
+    width: calc(100% - 40px); /* Define a largura do elemento. */
   }
   .hero {
     display: none;
   }
   .carouselWrapper {
+<<<<<<< Updated upstream
     display: flex;
     align-items: center;
     justify-content: center;
@@ -473,20 +503,33 @@ body {
   }
   .uniLogo {
     width: 80px;
+=======
+    gap: 12px; /* Define o espaço entre os itens. */
+  }
+  .carousel {
+    gap: 12px; /* Define o espaço entre os itens. */
+  }
+  .uniCard {
+    width: 150px; /* Define a largura do elemento. */
+    height: 80px; /* Define a altura do elemento. */
+  }
+  .uniLogo {
+    width: 90px; /* Define a largura do elemento. */
+>>>>>>> Stashed changes
   }
   .overview {
-    flex-direction: column;
+    flex-direction: column; /* Define a direção de organização dos itens flex. */
   }
   .pieChart {
-    width: 220px;
-    height: 220px;
+    width: 220px; /* Define a largura do elemento. */
+    height: 220px; /* Define a altura do elemento. */
   }
   .reviewCard {
-    flex-direction: column;
+    flex-direction: column; /* Define a direção de organização dos itens flex. */
   }
   .reviewTop {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
+    flex-direction: column; /* Define a direção de organização dos itens flex. */
+    align-items: flex-start; /* Alinha os itens no eixo transversal. */
+    gap: 12px; /* Define o espaço entre os itens. */
   }
 }

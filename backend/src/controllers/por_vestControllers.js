@@ -1,3 +1,4 @@
+// Liga a rota de listagem à consulta do modelo e prepara a resposta HTTP.
 const porVestModels = require("../models/por_vestModels");
 
 async function listarTudo(req, res) {

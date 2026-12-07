@@ -1,4 +1,9 @@
+<<<<<<< Updated upstream
 import { BrowserRouter as Router, Routes, Route, Navigate, Outlet } from "react-router-dom";
+=======
+// Componente raiz alternativo que monta a página USP.
+import { useState } from "react";
+>>>>>>> Stashed changes
 import "./App.css";
 import Login from "./pages/Login/Login";
 import Home from "./pages/Home/Home";

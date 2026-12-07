@@ -1,3 +1,4 @@
+// Lê os filtros recebidos pela rota, chama o modelo e prepara a resposta HTTP.
 const selectVestModels = require("../models/selectVestModels");
 
 async function selectView(req, res) {

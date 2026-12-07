@@ -26,20 +26,53 @@
 
 /* Caixa do formulário com campos em coluna e espaçamento vertical. */
 .LoginBox {
+<<<<<<< Updated upstream
   display: flex;
   flex-direction: column;
   justify-content: space-evenly;
   align-items: center;
   position: relative;
   top: 2rem;
+=======
+<<<<<<< Updated upstream
+  display: flex; /* Escolhe como os elementos internos são organizados. */
+  flex-direction: column; /* Define a direção de organização dos itens flex. */
+  justify-content: space-evenly; /* Distribui os itens no eixo principal. */
+  align-items: center; /* Alinha os itens no eixo transversal. */
+  position: relative; /* Define o método de posicionamento do elemento. */
+  top: -2rem; /* Define a propriedade top usada para estilizar este elemento. */
+=======
+  display: flex; /* Usa Flexbox */
+  flex-direction: column; /* Organiza os elementos verticalmente */
+  justify-content: space-evenly; /* Distribui os elementos com espaçamento uniforme */
+  align-items: center; /* Centraliza horizontalmente */
+  position: relative; /* Permite movimentação relativa */
+  top: 2rem; /* Move a caixa para baixo */
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
 }
 
 /* Posiciona o logo acima do formulário. */
 .alignLogo {
+<<<<<<< Updated upstream
   display: flex;
   justify-content: left;
   position: relative;
   left: 5rem;
+=======
+<<<<<<< Updated upstream
+  display: flex; /* Escolhe como os elementos internos são organizados. */
+  justify-content: left; /* Distribui os itens no eixo principal. */
+  position: relative; /* Define o método de posicionamento do elemento. */
+  left: 5rem; /* Define a propriedade left usada para estilizar este elemento. */
+  top: -2rem; /* Define a propriedade top usada para estilizar este elemento. */
+=======
+  display: flex; /* Usa Flexbox */
+  justify-content: left; /* Alinha o conteúdo à esquerda */
+  position: relative; /* Permite ajustes de posição */
+  left: 5rem; /* Move o logo para a direita */
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
 }
 
 .logo img {
@@ -48,10 +81,25 @@
 }
 
 .LoginBox h2 {
+<<<<<<< Updated upstream
   font-family: var(--fontFamilyH2);
   color: var(--colorH2);
   font-size: var(--fontSizeH2);
   position: relative;
+=======
+<<<<<<< Updated upstream
+  font-family: var(--fontFamilyH2); /* Define a fonte do texto. */
+  color: var(--colorH2); /* Define a cor do texto. */
+  font-size: var(--fontSizeH2); /* Define o tamanho do texto. */
+  position: relative; /* Define o método de posicionamento do elemento. */
+  top: -2rem; /* Define a propriedade top usada para estilizar este elemento. */
+=======
+  font-family: var(--fontFamilyH2); /* Fonte personalizada */
+  color: var(--colorH2); /* Cor do texto */
+  font-size: var(--fontSizeH2); /* Tamanho da fonte */
+  position: relative; /* Permite ajustes de posição */
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
 }
 
 /* Estilos dos labels e campos com ícones. */
@@ -65,6 +113,7 @@
 
 /* Moldura compartilhada entre ícone e input. */
 .inputImg {
+<<<<<<< Updated upstream
   display: flex;
   align-items: center;
   justify-content: center;
@@ -73,6 +122,26 @@
   border-radius: 20px;
   position: relative;
   width: 676px;
+=======
+<<<<<<< Updated upstream
+  display: flex; /* Escolhe como os elementos internos são organizados. */
+  align-items: center; /* Alinha os itens no eixo transversal. */
+  justify-content: center; /* Distribui os itens no eixo principal. */
+  border: 2px solid #afafaf; /* Define a borda do elemento. */
+  border-radius: 20px; /* Arredonda os cantos do elemento. */
+  position: relative; /* Define o método de posicionamento do elemento. */
+  width: 676px; /* Define a largura do elemento. */
+=======
+  display: flex; /* Usa Flexbox */
+  align-items: center; /* Centraliza verticalmente */
+  justify-content: center; /* Centraliza horizontalmente */
+  border: 2px solid #afafaf; /* Borda cinza */
+  background-color: #ffffff; /* Fundo branco */
+  border-radius: 20px; /* Bordas arredondadas */
+  position: relative; /* Permite ajustes de posição */
+  width: 676px; /* Largura do campo */
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
 }
 
 /* Campo de texto sem borda própria, usando a borda do container. */
@@ -120,60 +189,66 @@
 /* Versão mobile: remove imagem lateral e compacta campos/logotipo. */
 @media (max-width: 768px) {
   .container {
-    grid-template-columns: 1fr;
-    align-items: center;
+    grid-template-columns: 1fr; /* Define a propriedade grid-template-columns usada para estilizar este elemento. */
+    align-items: center; /* Alinha os itens no eixo transversal. */
   }
 
   .left {
-    display: none;
+    display: none; /* Escolhe como os elementos internos são organizados. */
   }
 
   .right {
-    height: auto;
-    padding: 1rem;
+    height: auto; /* Define a altura do elemento. */
+    padding: 1rem; /* Define o espaço interno do elemento. */
   }
 
+<<<<<<< Updated upstream
   loginBox {
     top: -2rem;
+=======
+  /* Ajuste da caixa de login */
+  .LoginBox {
+    top: -2rem; /* Define a propriedade top usada para estilizar este elemento. */
+>>>>>>> Stashed changes
   }
 
   .logo img {
-    width: 180px;
+    width: 180px; /* Define a largura do elemento. */
   }
 
   .alignLogo {
-    justify-content: left;
-    left: -1rem;
-    top: -2rem;
+    justify-content: left; /* Distribui os itens no eixo principal. */
+    left: -1rem; /* Define a propriedade left usada para estilizar este elemento. */
+    top: -2rem; /* Define a propriedade top usada para estilizar este elemento. */
   }
 
   .label {
-    width: 95%;
+    width: 95%; /* Define a largura do elemento. */
   }
 
   .input {
-    width: 85%;
-    height: 38px;
-    border-top-right-radius: 10px;
-    border-bottom-right-radius: 10px;
+    width: 85%; /* Define a largura do elemento. */
+    height: 38px; /* Define a altura do elemento. */
+    border-top-right-radius: 10px; /* Define a propriedade border-top-right-radius usada para estilizar este elemento. */
+    border-bottom-right-radius: 10px; /* Define a propriedade border-bottom-right-radius usada para estilizar este elemento. */
   }
   .inputImg {
-    width: 95%;
-    height: 42px;
+    width: 95%; /* Define a largura do elemento. */
+    height: 42px; /* Define a altura do elemento. */
   }
 
   .LoginBox h2 {
-    font-family: var(--fontFamilyH2);
-    color: var(--colorH2);
-    font-size: 24px;
-    position: relative;
-    top: -2rem;
-    justify-content: left;
-    left: -2.5rem;
+    font-family: var(--fontFamilyH2); /* Define a fonte do texto. */
+    color: var(--colorH2); /* Define a cor do texto. */
+    font-size: 24px; /* Define o tamanho do texto. */
+    position: relative; /* Define o método de posicionamento do elemento. */
+    top: -2rem; /* Define a propriedade top usada para estilizar este elemento. */
+    justify-content: left; /* Distribui os itens no eixo principal. */
+    left: -2.5rem; /* Define a propriedade left usada para estilizar este elemento. */
   }
 
   .btnSubmit {
-    width: 180px;
-    height: 60px;
+    width: 180px; /* Define a largura do elemento. */
+    height: 60px; /* Define a altura do elemento. */
   }
 }
